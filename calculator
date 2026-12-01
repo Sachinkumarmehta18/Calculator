@@ -1,0 +1,7 @@
+print("Sum:",4+2)
+print("Substract:",4-2)
+print("Multiply:",4*2)
+print("divide:",4/2)
+print("Modulus:",4%2)
+print("floor:",4//2)
+print("double:",4**2)
